@@ -36,4 +36,4 @@ Mall Customer Segmentation Dataset
 - Generated targeted marketing insights
 ## Project Output
 
-![Customer Segmentation](customer_segments.png)
+![Customer Segmentation](Customer_segments.png)
