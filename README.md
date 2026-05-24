@@ -34,3 +34,6 @@ Mall Customer Segmentation Dataset
 - Identified budget customers
 - Analyzed customer spending behavior
 - Generated targeted marketing insights
+## Project Output
+
+![Customer Segmentation](customer_segments.png)
